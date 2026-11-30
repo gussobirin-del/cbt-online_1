@@ -1,0 +1,6 @@
+{
+  "name": "CBT Online - SMK Medina Bandung",
+  "description": "Aplikasi Computer Based Test (CBT) berbasis web dan mobile untuk SMK Medina Bandung dengan sistem anti-curang, jadwal tayang soal, integrasi Google Form, rekapitulasi nilai, impor Excel, dan sinkronisasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

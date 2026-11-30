@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@keyframes pulseDanger {
+  0%, 100% {
+    background-color: rgba(153, 27, 27, 0.96);
+  }
+  50% {
+    background-color: rgba(185, 28, 28, 0.98);
+  }
+}
+
+.warning-overlay {
+  animation: pulseDanger 1.2s ease-in-out infinite;
+}
+
+.exam-no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .warning-overlay {
+    animation: none;
+    background-color: rgba(153, 27, 27, 0.97);
+  }
+}
